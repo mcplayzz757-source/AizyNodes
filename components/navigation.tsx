@@ -6,6 +6,7 @@ import CurrencyToggle from "./currency-toggle"
 import Link from "next/link"
 import Image from "next/image"
 import { useAuth } from "@/lib/auth-context"
+import { ExternalLink } from "lucide-react"
 
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false)
@@ -68,6 +69,15 @@ export default function Navigation() {
             >
               Payment Methods
             </button>
+            <a
+              href="https://aizy.extremenodes.online/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 text-muted-foreground hover:text-accent transition-colors duration-300 hover:drop-shadow-[0_0_8px_rgba(138,98,255,0.8)]"
+            >
+              Panel
+              <ExternalLink className="w-3 h-3" />
+            </a>
           </div>
         </div>
 
