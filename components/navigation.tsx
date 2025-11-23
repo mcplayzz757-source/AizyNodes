@@ -70,7 +70,7 @@ export default function Navigation() {
               Payment Methods
             </button>
             <a
-              href="https://aizy.extremenodes.online/"
+              href="https://panel.aizynodes.online/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 text-muted-foreground hover:text-accent transition-colors duration-300 hover:drop-shadow-[0_0_8px_rgba(138,98,255,0.8)]"
